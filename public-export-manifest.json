@@ -1,8 +1,9 @@
 {
   "format": "academic-public-static-v1",
-  "generatedAt": "2026-12-12T14:34:43.090Z",
+  "generatedAt": "2026-12-12T14:40:15.454Z",
   "files": [
     "404.html",
+    "UPSTREAM-LICENSE.txt",
     "assets/css/academicons.css",
     "assets/css/academicons.min.css",
     "assets/css/cms-custom.css",
@@ -92,10 +93,10 @@
     "zh/updates/entry-ff69e312/index.html",
     "zh/year-archive/index.html"
   ],
-  "fileCount": 89,
+  "fileCount": 90,
   "htmlCount": 28,
   "mediaCount": 8,
-  "bytes": 13722682,
+  "bytes": 13723780,
   "attachments": [
     {
       "path": "/media/1833b4c7-2106-486d-a47f-21485672a46b.jpg",
