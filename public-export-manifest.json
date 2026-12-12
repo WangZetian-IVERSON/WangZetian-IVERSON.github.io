@@ -1,6 +1,6 @@
 {
   "format": "academic-public-static-v1",
-  "generatedAt": "2026-12-12T14:40:15.454Z",
+  "generatedAt": "2026-12-12T14:43:15.994Z",
   "files": [
     "404.html",
     "UPSTREAM-LICENSE.txt",
@@ -75,6 +75,7 @@
     "robots.txt",
     "sitemap.xml",
     "sitemap/index.html",
+    "tags/index.html",
     "updates/entry-6a00d78c/index.html",
     "updates/entry-ff69e312/index.html",
     "year-archive/index.html",
@@ -93,10 +94,10 @@
     "zh/updates/entry-ff69e312/index.html",
     "zh/year-archive/index.html"
   ],
-  "fileCount": 90,
-  "htmlCount": 28,
+  "fileCount": 91,
+  "htmlCount": 29,
   "mediaCount": 8,
-  "bytes": 13723780,
+  "bytes": 13738441,
   "attachments": [
     {
       "path": "/media/1833b4c7-2106-486d-a47f-21485672a46b.jpg",
