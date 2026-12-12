@@ -1,0 +1,427 @@
+
+
+<!doctype html>
+<html lang="en-US" class="no-js">
+  <head>
+    
+
+<meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+<title>            EARNEST Virtual Avatar System （ already done）      Wang Zetian      </title>
+
+
+
+<meta name="description" content="EARNEST is an integrated platform for creating AI avatars that speak, move, and hold conversations. It combines LLM-powered dialogue, speech recognition, text-to-speech, and animation import in one workspace. Users define a character’s personality and behaviour through prompts, add a voice and animations, then talk to the avatar and revise how it responds. In a four-week workshop, nine undergraduate teams used EARNEST to build and test their own agents. By linking 172 prompt revisions with 3,249 conversation records, we examined what students changed in their agents and how they tested the updated versions.">
+
+
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2026-01-10T00:00:00+08:00">
+
+
+
+  <link rel="canonical" href="https://wangzetian-iverson.github.io/portfolio/https-avatars-sustainer-ai-13ba4c27/">
+
+
+<link rel="alternate" hreflang="zh-CN" href="https://wangzetian-iverson.github.io/zh/portfolio/https-avatars-sustainer-ai-13ba4c27/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Wang Zetian"> 
+<meta property="og:title" content="EARNEST Virtual Avatar System （ already done）">
+
+  <meta property="og:type" content="article">
+
+
+
+  <meta property="og:description" name="description" content="EARNEST is an integrated platform for creating AI avatars that speak, move, and hold conversations. It combines LLM-powered dialogue, speech recognition, text-to-speech, and animation import in one workspace. Users define a character’s personality and behaviour through prompts, add a voice and animations, then talk to the avatar and revise how it responds. In a four-week workshop, nine undergraduate teams used EARNEST to build and test their own agents. By linking 172 prompt revisions with 3,249 conversation records, we examined what students changed in their agents and how they tested the updated versions.">
+
+
+  <meta property="og:url" content="https://wangzetian-iverson.github.io/portfolio/https-avatars-sustainer-ai-13ba4c27/">
+
+
+  <meta property="og:image" content="https://wangzetian-iverson.github.io/images/og-image.png">
+  
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+  
+
+
+
+
+
+<link href="https://wangzetian-iverson.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="Wang Zetian Feed">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+
+    
+
+<!-- start custom head snippets -->
+
+<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<script src="/assets/js/jquery.min.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="stylesheet" href="/assets/css/academicons.min.css">
+
+<!-- Support for Font Awesome -->
+ <link rel="preload" href="/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/css/fontawesome.css"></noscript>
+
+<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
+<link rel="manifest" href="/images/manifest.json">
+<link rel="icon" href="/images/favicon.ico">
+<meta name="theme-color" content="var(--global-bg-color)">
+
+<!-- end custom head snippets -->
+<link rel="stylesheet" href="/assets/css/cms-custom.css">
+
+<script src="/assets/js/site-language.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist ">
+            <a href="/" translate="no">Wang Zetian</a>
+          </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/">About</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/publications/">Publications</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item selected">
+              <a href="/portfolio/">Projects</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/year-archive/">Updates</a>
+            </li>
+          
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="Toggle theme"></i></button>
+          </li>
+          
+          <li class="masthead__menu-item persist site-language-control" translate="no">
+            
+            
+            <a id="site-language-toggle" href="/zh/portfolio/https-avatars-sustainer-ai-13ba4c27/" lang="zh-CN" hreflang="zh-CN" aria-label="切换为中文">中文</a>
+          </li>
+          
+        </ul>
+        <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+
+  <div class="sidebar sticky">
+  
+
+
+
+
+<div itemscope itemtype="http://schema.org/Person">
+
+  <div class="author__avatar">
+    
+    
+    	<img src="/media/1833b4c7-2106-486d-a47f-21485672a46b.jpg" alt="Wang Zetian" translate="no" data-site-owner-name-alt data-name-zh="汪泽田" fetchpriority="high">
+    
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name" translate="no" data-site-owner-name data-name-zh="汪泽田">Wang Zetian</h3>
+    
+    <p class="author__bio">AI in Education engineering, RAG, Learning Analytics, Multimodal Large Language Model</p>
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse" data-i18n="profile.details">Profile</button>
+    <ul class="author__urls social-icons">
+      <!-- Font Awesome icons / Biographic information  -->
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>ZheJiang JiaXin</li>
+      
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>Hongkong polytechnic university</li>
+      
+      
+      
+        <li><a href="mailto:26139861r@connect.polyu.h"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Email</a></li>
+      
+
+      <!-- Font Awesome and Academicons icons / Academic websites -->
+      
+            
+      
+            
+      
+      
+        <li><a href="https://orcid.org/0009-0002-3250-3609"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+      
+                              
+      
+      
+      
+      
+      
+
+      <!-- Font Awesome icons / Repositories and software development -->
+      
+            
+            
+      
+            
+            
+
+      <!-- Font Awesome icons / Social media -->
+              
+      
+      
+            
+      
+                  
+                  
+      
+            
+            
+            
+      
+            
+                  
+            
+      
+            
+            
+      
+              
+      
+                      
+      
+      
+            
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <meta itemprop="headline" content="EARNEST Virtual Avatar System （ already done）">
+    <meta itemprop="description" content="EARNEST is an integrated platform for creating AI avatars that speak, move, and hold conversations. It combines LLM-powered dialogue, speech recognition, text-to-speech, and animation import in one workspace. Users define a character’s personality and behaviour through prompts, add a voice and animations, then talk to the avatar and revise how it responds. In a four-week workshop, nine undergraduate teams used EARNEST to build and test their own agents. By linking 172 prompt revisions with 3,249 conversation records, we examined what students changed in their agents and how they tested the updated versions.">
+    <meta itemprop="datePublished" content="2026-01-10T00:00:00+08:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 class="page__title" itemprop="headline">EARNEST Virtual Avatar System （ already done）
+</h1>
+          
+        
+        
+        
+          <p class="page__date"><time datetime="2026-01-10T00:00:00+08:00">2026-01-10</time></p>
+            
+        </header>
+      
+
+      <section class="page__content" itemprop="text">
+        
+        <p class="project-website"><strong data-i18n="projects.website">Project website</strong><a href="https://avatars.sustainer.ai/" target="_blank" rel="noopener noreferrer" translate="no">https://avatars.sustainer.ai/</a></p>
+        
+        <p><img src="/media/1543c495-e9d8-4745-be6e-f01969a1e7f7.png" alt="å±å¹æªå¾ 2026-12-11 150046.png">
+EARNEST is an integrated platform for creating interactive AI avatars that can speak, move, and hold a conversation. It brings together large language model (LLM) dialogue, automatic speech recognition, text-to-speech (TTS), and animation import in a single workspace. Users write prompts to define a character’s personality, conversational style, and behavioural rules, then add a voice and import animations to bring the character to life. They can speak directly with the avatar, observe how it responds in different scenarios, and revise its instructions before testing the next version.</p>
+<p>We developed EARNEST to support hands-on learning through AI agent design. In a four-week workshop, nine undergraduate teams used the platform to build and refine their own conversational agents. A team could, for example, revise how a companion avatar should respond to a distressed user, then test whether its next version offered the intended support. The platform gave students a way to turn an abstract design decision into an interaction they could try for themselves.</p>
+<p>EARNEST also served as a research platform for studying how students test what they build. In our companion study, we developed a dual-track coding scheme (DT-DAC) and applied it to 172 prompt transitions and 3,249 conversation records. The scheme links changes in an avatar’s instructions to the conversations students had with its updated version. By examining these two records together, we could distinguish what students changed from what they actually tested next. This makes EARNEST useful both as a tool for creating conversational agents and as a way to study how learners design, test, and refine them.</p>
+
+
+
+        <!-- Render the citation if supplied -->
+
+<!-- Create the variable so it exists in the event there is no citation -->
+
+
+
+
+<!-- If we have a block, display it after removing the pipe -->
+
+         
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+
+  
+
+
+
+
+
+  
+  
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fa fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      
+      
+      <a href="/tags/#interactive-ai-avatars-llm-powered-dialogue-speech-recog" class="page__taxonomy-item" rel="tag">Interactive AI Avatars · LLM-Powered Dialogue · Speech Recog</a>
+    
+    </span>
+  </p>
+
+
+
+
+
+      </footer>
+
+      
+
+      
+
+
+
+  <nav class="pagination">
+    
+      <a href="/portfolio/entry-19ec1590/" class="pagination--pager" title="OptiZone: Adaptive AI Interview Training
+">Previous</a>
+    
+    
+      <a href="/portfolio/entry-64756022/" class="pagination--pager" title="Young Scientists Fund of the National Natural Science Foundation of China（under research）
+">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+
+    <div class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- Support for MathJax -->
+
+
+<!-- end custom footer snippets -->
+
+        
+
+
+
+<div class="page__footer-copyright">
+  © 2026 <span translate="no">Wang Zetian</span>, Powered by <a href="https://jekyllrb.com" rel="nofollow" translate="no">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io" translate="no">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow" translate="no">Minimal Mistakes</a>.<br>
+  <span data-i18n="footer.updated">Updated</span> 2026-12-12 · <a href="/sitemap/">Sitemap</a>
+</div>
+
+      </footer>
+    </div>
+
+    <script type="module" src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+  </body>
+</html>
+

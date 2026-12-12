@@ -1,0 +1,448 @@
+
+
+<!doctype html>
+<html lang="en-US" class="no-js">
+  <head>
+    
+
+<meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+<title>            Talk That Touches the Rules: A Statistical Discourse Analysis of Students’ Conversations with the AI Agents They Built      Wang Zetian      </title>
+
+
+
+<meta name="description" content="We adapted statistical discourse analysis to study how students test the AI agents they build. The key adaptation was to read each conversation against the rules students wrote for their own agent. That makes it possible to distinguish ordinary conversation from moments when students fill in, revise, challenge, or add a rule. We coded agent replies and subsequent student turns separately, without showing coders the other turn in the pair. Across 998 conversational transitions from nine undergraduate teams, questions about conditions already written into the prompt were followed by more rule engagement than other parameter questions (37.1% vs. 14.3%), even when the prompt text was held constant.">
+
+
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2026-11-24T00:00:00+08:00">
+
+
+
+  <link rel="canonical" href="https://wangzetian-iverson.github.io/publications/entry-2c8e8b7d/">
+
+
+<link rel="alternate" hreflang="zh-CN" href="https://wangzetian-iverson.github.io/zh/publications/entry-2c8e8b7d/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Wang Zetian"> 
+<meta property="og:title" content="Talk That Touches the Rules: A Statistical Discourse Analysis of Students’ Conversations with the AI Agents They Built">
+
+  <meta property="og:type" content="article">
+
+
+
+  <meta property="og:description" name="description" content="We adapted statistical discourse analysis to study how students test the AI agents they build. The key adaptation was to read each conversation against the rules students wrote for their own agent. That makes it possible to distinguish ordinary conversation from moments when students fill in, revise, challenge, or add a rule. We coded agent replies and subsequent student turns separately, without showing coders the other turn in the pair. Across 998 conversational transitions from nine undergraduate teams, questions about conditions already written into the prompt were followed by more rule engagement than other parameter questions (37.1% vs. 14.3%), even when the prompt text was held constant.">
+
+
+  <meta property="og:url" content="https://wangzetian-iverson.github.io/publications/entry-2c8e8b7d/">
+
+
+  <meta property="og:image" content="https://wangzetian-iverson.github.io/images/og-image.png">
+  
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+  
+
+
+
+
+
+<link href="https://wangzetian-iverson.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="Wang Zetian Feed">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+
+    
+
+<!-- start custom head snippets -->
+
+<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<script src="/assets/js/jquery.min.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="stylesheet" href="/assets/css/academicons.min.css">
+
+<!-- Support for Font Awesome -->
+ <link rel="preload" href="/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/css/fontawesome.css"></noscript>
+
+<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
+<link rel="manifest" href="/images/manifest.json">
+<link rel="icon" href="/images/favicon.ico">
+<meta name="theme-color" content="var(--global-bg-color)">
+
+<!-- end custom head snippets -->
+<link rel="stylesheet" href="/assets/css/cms-custom.css">
+
+<script src="/assets/js/site-language.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist ">
+            <a href="/" translate="no">Wang Zetian</a>
+          </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/">About</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item selected">
+              <a href="/publications/">Publications</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/portfolio/">Projects</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/year-archive/">Updates</a>
+            </li>
+          
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="Toggle theme"></i></button>
+          </li>
+          
+          <li class="masthead__menu-item persist site-language-control" translate="no">
+            
+            
+            <a id="site-language-toggle" href="/zh/publications/entry-2c8e8b7d/" lang="zh-CN" hreflang="zh-CN" aria-label="切换为中文">中文</a>
+          </li>
+          
+        </ul>
+        <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+
+  <div class="sidebar sticky">
+  
+
+
+
+
+<div itemscope itemtype="http://schema.org/Person">
+
+  <div class="author__avatar">
+    
+    
+    	<img src="/media/1833b4c7-2106-486d-a47f-21485672a46b.jpg" alt="Wang Zetian" translate="no" data-site-owner-name-alt data-name-zh="汪泽田" fetchpriority="high">
+    
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name" translate="no" data-site-owner-name data-name-zh="汪泽田">Wang Zetian</h3>
+    
+    <p class="author__bio">AI in Education engineering, RAG, Learning Analytics, Multimodal Large Language Model</p>
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse" data-i18n="profile.details">Profile</button>
+    <ul class="author__urls social-icons">
+      <!-- Font Awesome icons / Biographic information  -->
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>ZheJiang JiaXin</li>
+      
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>Hongkong polytechnic university</li>
+      
+      
+      
+        <li><a href="mailto:26139861r@connect.polyu.h"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Email</a></li>
+      
+
+      <!-- Font Awesome and Academicons icons / Academic websites -->
+      
+            
+      
+            
+      
+      
+        <li><a href="https://orcid.org/0009-0002-3250-3609"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+      
+                              
+      
+      
+      
+      
+      
+
+      <!-- Font Awesome icons / Repositories and software development -->
+      
+            
+            
+      
+            
+            
+
+      <!-- Font Awesome icons / Social media -->
+              
+      
+      
+            
+      
+                  
+                  
+      
+            
+            
+            
+      
+            
+                  
+            
+      
+            
+            
+      
+              
+      
+                      
+      
+      
+            
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Talk That Touches the Rules: A Statistical Discourse Analysis of Students’ Conversations with the AI Agents They Built">
+    <meta itemprop="description" content="We adapted statistical discourse analysis to study how students test the AI agents they build. The key adaptation was to read each conversation against the rules students wrote for their own agent. That makes it possible to distinguish ordinary conversation from moments when students fill in, revise, challenge, or add a rule. We coded agent replies and subsequent student turns separately, without showing coders the other turn in the pair. Across 998 conversational transitions from nine undergraduate teams, questions about conditions already written into the prompt were followed by more rule engagement than other parameter questions (37.1% vs. 14.3%), even when the prompt text was held constant.">
+    <meta itemprop="datePublished" content="2026-11-24T00:00:00+08:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 class="page__title" itemprop="headline">Talk That Touches the Rules: A Statistical Discourse Analysis of Students’ Conversations with the AI Agents They Built
+</h1>
+          
+        
+        
+        
+          <p><i>Journal of learning analytics ( JCR Q1, IF 3.9)  / Lak 2027</i> · 2026 · <span translate="no"><strong>Zetian Wang</strong>, Guanliang Chen, Wangda Zhu</span></p>
+            
+        </header>
+      
+
+      <section class="page__content" itemprop="text">
+        
+        <p><strong>Authors:</strong> <span translate="no"><strong>Zetian Wang</strong>, Guanliang Chen, Wangda Zhu</span></p>
+
+<p>Students who build AI agents by writing rule prompts test them by talking to them, yet only some of what they say engages their rules. We coded an input as a condition move when, read against the rule prompt and the preceding input, it filled an open condition, changed an explicit one, posed a counterfactual, or added a lasting rule. Drawing on social metacognition and conversation analysis, we contrasted an invitation account, in which parameter questions open the design, with a constraint account, in which questions bind the next turn to answering them. Statistical discourse analysis of 998 conversational edges from nine teams’ companion agents related reply functions, coded without the next input, to condition moves, coded without the reply. Condition moves occurred on 18.6% of edges. Parameter questions about registered conditions were followed by more condition moves than other parameter questions (37.1% vs. 14.3%; OR = 3.46, small-sample-corrected 95% CI [1.90, 6.28]), also with the prompt text held constant. Neither parameter questions as a class (OR = 1.13, [0.80, 1.61]) nor a condition move on the preceding linked edge (OR = 1.76, [0.63, 4.91]) was clearly associated with condition moves, and the contrast with clarifying questions was inconclusive. Reading inputs against the learner’s own rules makes rule-engaging talk measurable for learning analytics; the next input was more often rule-engaging when the question concerned a written rule.
+<a href="/media/20b668d5-fd37-4ebe-bfaf-3707833e188c.pdf" rel="noopener noreferrer">LAK27_276_Camera_Ready.pdf</a></p>
+
+
+
+        <!-- Render the citation if supplied -->
+
+<!-- Create the variable so it exists in the event there is no citation -->
+
+
+
+
+<!-- If we have a block, display it after removing the pipe -->
+
+         
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+
+  
+
+
+
+
+
+  
+  
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fa fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      
+      
+      <a href="/tags/#conversational-agents" class="page__taxonomy-item" rel="tag">conversational agents</a><span class="sep">, </span>
+    
+      
+      
+      <a href="/tags/#design-education" class="page__taxonomy-item" rel="tag">design education.</a><span class="sep">, </span>
+    
+      
+      
+      <a href="/tags/#human-ai-dialogue" class="page__taxonomy-item" rel="tag">human–AI dialogue</a><span class="sep">, </span>
+    
+      
+      
+      <a href="/tags/#prompt-design" class="page__taxonomy-item" rel="tag">prompt design</a><span class="sep">, </span>
+    
+      
+      
+      <a href="/tags/#questioning" class="page__taxonomy-item" rel="tag">questioning</a><span class="sep">, </span>
+    
+      
+      
+      <a href="/tags/#social-metacognition" class="page__taxonomy-item" rel="tag">social metacognition</a><span class="sep">, </span>
+    
+      
+      
+      <a href="/tags/#statistical-discourse-analysis" class="page__taxonomy-item" rel="tag">Statistical discourse analysis</a>
+    
+    </span>
+  </p>
+
+
+
+
+
+      </footer>
+
+      
+
+      
+
+
+
+  <nav class="pagination">
+    
+      <a href="#" class="pagination--pager disabled">Previous</a>
+    
+    
+      <a href="/publications/entry-364d9cba/" class="pagination--pager" title="Tracing Prompt Revision and Follow-Up Interaction  in a Conversational-AI Design Workshop
+">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+
+    <div class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- Support for MathJax -->
+
+
+<!-- end custom footer snippets -->
+
+        
+
+
+
+<div class="page__footer-copyright">
+  © 2026 <span translate="no">Wang Zetian</span>, Powered by <a href="https://jekyllrb.com" rel="nofollow" translate="no">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io" translate="no">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow" translate="no">Minimal Mistakes</a>.<br>
+  <span data-i18n="footer.updated">Updated</span> 2026-12-12 · <a href="/sitemap/">Sitemap</a>
+</div>
+
+      </footer>
+    </div>
+
+    <script type="module" src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+  </body>
+</html>
+

@@ -1,0 +1,401 @@
+
+
+<!doctype html>
+<html lang="en-US" class="no-js">
+  <head>
+    
+
+<meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+<title>            Architecture of Early Screening Models for Autism（under research）      Wang Zetian      </title>
+
+
+
+<meta name="description" content="TRACE is a privacy-preserving, open-weight video assessment support system that helps families and clinicians decide whether children aged 0 to 6 should seek developmental evaluation. Built exclusively from typically developing children and public developmental scales—without patient videos or diagnostic labels—TRACE analyzes one to three everyday home clips plus at most three 20-second prompted play interactions. Using an age-blind measurement chain with opportunity locking, it distinguishes genuine non-responses from unobserved behaviours, outputs an uncertainty range on the continuous D-score scale, and delivers time-stamped, replayable evidence records for clinician review while keeping all videos strictly on the local project server.">
+
+
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2026-11-11T00:00:00+08:00">
+
+
+
+  <link rel="canonical" href="https://wangzetian-iverson.github.io/portfolio/entry-a7792531/">
+
+
+<link rel="alternate" hreflang="zh-CN" href="https://wangzetian-iverson.github.io/zh/portfolio/entry-a7792531/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Wang Zetian"> 
+<meta property="og:title" content="Architecture of Early Screening Models for Autism（under research）">
+
+  <meta property="og:type" content="article">
+
+
+
+  <meta property="og:description" name="description" content="TRACE is a privacy-preserving, open-weight video assessment support system that helps families and clinicians decide whether children aged 0 to 6 should seek developmental evaluation. Built exclusively from typically developing children and public developmental scales—without patient videos or diagnostic labels—TRACE analyzes one to three everyday home clips plus at most three 20-second prompted play interactions. Using an age-blind measurement chain with opportunity locking, it distinguishes genuine non-responses from unobserved behaviours, outputs an uncertainty range on the continuous D-score scale, and delivers time-stamped, replayable evidence records for clinician review while keeping all videos strictly on the local project server.">
+
+
+  <meta property="og:url" content="https://wangzetian-iverson.github.io/portfolio/entry-a7792531/">
+
+
+  <meta property="og:image" content="https://wangzetian-iverson.github.io/images/og-image.png">
+  
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+  
+
+
+
+
+
+<link href="https://wangzetian-iverson.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="Wang Zetian Feed">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+
+    
+
+<!-- start custom head snippets -->
+
+<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<script src="/assets/js/jquery.min.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="stylesheet" href="/assets/css/academicons.min.css">
+
+<!-- Support for Font Awesome -->
+ <link rel="preload" href="/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/css/fontawesome.css"></noscript>
+
+<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
+<link rel="manifest" href="/images/manifest.json">
+<link rel="icon" href="/images/favicon.ico">
+<meta name="theme-color" content="var(--global-bg-color)">
+
+<!-- end custom head snippets -->
+<link rel="stylesheet" href="/assets/css/cms-custom.css">
+
+<script src="/assets/js/site-language.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist ">
+            <a href="/" translate="no">Wang Zetian</a>
+          </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/">About</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/publications/">Publications</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item selected">
+              <a href="/portfolio/">Projects</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/year-archive/">Updates</a>
+            </li>
+          
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="Toggle theme"></i></button>
+          </li>
+          
+          <li class="masthead__menu-item persist site-language-control" translate="no">
+            
+            
+            <a id="site-language-toggle" href="/zh/portfolio/entry-a7792531/" lang="zh-CN" hreflang="zh-CN" aria-label="切换为中文">中文</a>
+          </li>
+          
+        </ul>
+        <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+
+  <div class="sidebar sticky">
+  
+
+
+
+
+<div itemscope itemtype="http://schema.org/Person">
+
+  <div class="author__avatar">
+    
+    
+    	<img src="/media/1833b4c7-2106-486d-a47f-21485672a46b.jpg" alt="Wang Zetian" translate="no" data-site-owner-name-alt data-name-zh="汪泽田" fetchpriority="high">
+    
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name" translate="no" data-site-owner-name data-name-zh="汪泽田">Wang Zetian</h3>
+    
+    <p class="author__bio">AI in Education engineering, RAG, Learning Analytics, Multimodal Large Language Model</p>
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse" data-i18n="profile.details">Profile</button>
+    <ul class="author__urls social-icons">
+      <!-- Font Awesome icons / Biographic information  -->
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>ZheJiang JiaXin</li>
+      
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>Hongkong polytechnic university</li>
+      
+      
+      
+        <li><a href="mailto:26139861r@connect.polyu.h"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Email</a></li>
+      
+
+      <!-- Font Awesome and Academicons icons / Academic websites -->
+      
+            
+      
+            
+      
+      
+        <li><a href="https://orcid.org/0009-0002-3250-3609"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+      
+                              
+      
+      
+      
+      
+      
+
+      <!-- Font Awesome icons / Repositories and software development -->
+      
+            
+            
+      
+            
+            
+
+      <!-- Font Awesome icons / Social media -->
+              
+      
+      
+            
+      
+                  
+                  
+      
+            
+            
+            
+      
+            
+                  
+            
+      
+            
+            
+      
+              
+      
+                      
+      
+      
+            
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Architecture of Early Screening Models for Autism（under research）">
+    <meta itemprop="description" content="TRACE is a privacy-preserving, open-weight video assessment support system that helps families and clinicians decide whether children aged 0 to 6 should seek developmental evaluation. Built exclusively from typically developing children and public developmental scales—without patient videos or diagnostic labels—TRACE analyzes one to three everyday home clips plus at most three 20-second prompted play interactions. Using an age-blind measurement chain with opportunity locking, it distinguishes genuine non-responses from unobserved behaviours, outputs an uncertainty range on the continuous D-score scale, and delivers time-stamped, replayable evidence records for clinician review while keeping all videos strictly on the local project server.">
+    <meta itemprop="datePublished" content="2026-11-11T00:00:00+08:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 class="page__title" itemprop="headline">Architecture of Early Screening Models for Autism（under research）
+</h1>
+          
+        
+        
+        
+          <p class="page__date"><time datetime="2026-11-11T00:00:00+08:00">2026-11-11</time></p>
+            
+        </header>
+      
+
+      <section class="page__content" itemprop="text">
+        
+        <p>Early developmental assessment from home videos faces three fundamental challenges when using vision-language models (VLMs): models frequently fabricate unseen behaviours, infer scores from visual age cues rather than actual performance, and swallow negative evidence by glossing over non-responses or confusing missing opportunities with failures.</p>
+<p>TRACE addresses these challenges through a psychometric measurement and audit architecture built entirely from typically developing children and a public bank of 818 items across 21 developmental scales, requiring zero patient diagnostic labels. Its three-stage measurement chain decouples a two-pass behavioural describer, a scale reader, and age-blind scoring on the continuous D-score scale. Through opportunity locking, every record is classified as done, valid opportunity, not done, or not observed, ensuring that missing or unreadable windows are never miscounted as developmental failures. TRACE systematically audits and repairs three VLM shortcut biases on typical children—fabricating, age-reading, and failure-swallowing—and cryptographically freezes the system before any clinical cohort testing.</p>
+<p>In deployment, families submit one to three everyday play clips and, only if another clip could change the advice, record at most three 20-second prompted tasks. Running open-weight models locally so videos never leave the project server, TRACE compares the child's D-score range against a clinical cut-point to provide three-tier advice on seeking assessment—never a diagnosis. Clinicians directly inspect time-stamped, replayable evidence clips, while new hospital sites calibrate and audit performance using local typical children alone, requiring zero patient labels.
+<img src="/media/9048f4cb-4ef8-452d-86c7-314df6d1e3c6.png" alt="A4_v10.png"></p>
+
+
+
+        <!-- Render the citation if supplied -->
+
+<!-- Create the variable so it exists in the event there is no citation -->
+
+
+
+
+<!-- If we have a block, display it after removing the pipe -->
+
+         
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+
+
+
+      </footer>
+
+      
+
+      
+
+
+
+  <nav class="pagination">
+    
+      <a href="/portfolio/entry-64756022/" class="pagination--pager" title="Young Scientists Fund of the National Natural Science Foundation of China（under research）
+">Previous</a>
+    
+    
+      <a href="#" class="pagination--pager disabled">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+
+    <div class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- Support for MathJax -->
+
+
+<!-- end custom footer snippets -->
+
+        
+
+
+
+<div class="page__footer-copyright">
+  © 2026 <span translate="no">Wang Zetian</span>, Powered by <a href="https://jekyllrb.com" rel="nofollow" translate="no">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io" translate="no">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow" translate="no">Minimal Mistakes</a>.<br>
+  <span data-i18n="footer.updated">Updated</span> 2026-12-12 · <a href="/sitemap/">Sitemap</a>
+</div>
+
+      </footer>
+    </div>
+
+    <script type="module" src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+  </body>
+</html>
+

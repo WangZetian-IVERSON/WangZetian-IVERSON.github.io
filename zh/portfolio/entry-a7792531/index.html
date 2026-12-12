@@ -1,0 +1,401 @@
+
+
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+  <head>
+    
+
+<meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+<title>            自闭症早期筛查模型架构（研究中）      汪泽田      </title>
+
+
+
+<meta name="description" content="TRACE 是一个保护隐私、采用开放权重模型的视频评估辅助系统，帮助家庭与临床医生判断 0 至 6 岁儿童是否需要接受发育评估。系统完全基于典型发育儿童的数据及公开发育量表构建，不使用患者视频或诊断标签。TRACE 分析一至三个日常家庭视频片段，以及最多三个、每个 20 秒的引导式游戏互动片段。系统通过带有机会锁定机制、不读取年龄信息的测量链，区分真正的未反应与未被观察到的行为，输出连续 D-score 量尺上的不确定性范围，并为临床医生提供带时间戳、可回放的证据记录。所有视频均严格保留在项目本地服务器上。">
+
+
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2026-11-11T00:00:00+08:00">
+
+
+
+  <link rel="canonical" href="https://wangzetian-iverson.github.io/zh/portfolio/entry-a7792531/">
+
+
+<link rel="alternate" hreflang="en" href="https://wangzetian-iverson.github.io/portfolio/entry-a7792531/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="汪泽田"> 
+<meta property="og:title" content="自闭症早期筛查模型架构（研究中）">
+
+  <meta property="og:type" content="article">
+
+
+
+  <meta property="og:description" name="description" content="TRACE 是一个保护隐私、采用开放权重模型的视频评估辅助系统，帮助家庭与临床医生判断 0 至 6 岁儿童是否需要接受发育评估。系统完全基于典型发育儿童的数据及公开发育量表构建，不使用患者视频或诊断标签。TRACE 分析一至三个日常家庭视频片段，以及最多三个、每个 20 秒的引导式游戏互动片段。系统通过带有机会锁定机制、不读取年龄信息的测量链，区分真正的未反应与未被观察到的行为，输出连续 D-score 量尺上的不确定性范围，并为临床医生提供带时间戳、可回放的证据记录。所有视频均严格保留在项目本地服务器上。">
+
+
+  <meta property="og:url" content="https://wangzetian-iverson.github.io/zh/portfolio/entry-a7792531/">
+
+
+  <meta property="og:image" content="https://wangzetian-iverson.github.io/images/og-image.png">
+  
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+  
+
+
+
+
+
+<link href="https://wangzetian-iverson.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="汪泽田 订阅">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+
+    
+
+<!-- start custom head snippets -->
+
+<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<script src="/assets/js/jquery.min.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="stylesheet" href="/assets/css/academicons.min.css">
+
+<!-- Support for Font Awesome -->
+ <link rel="preload" href="/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/css/fontawesome.css"></noscript>
+
+<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
+<link rel="manifest" href="/images/manifest.json">
+<link rel="icon" href="/images/favicon.ico">
+<meta name="theme-color" content="var(--global-bg-color)">
+
+<!-- end custom head snippets -->
+<link rel="stylesheet" href="/assets/css/cms-custom.css">
+
+<script src="/assets/js/site-language.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist ">
+            <a href="/zh/" translate="no">汪泽田</a>
+          </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/zh/">简介</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/zh/publications/">论文</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item selected">
+              <a href="/zh/portfolio/">项目</a>
+            </li>
+          
+            
+            
+            
+            <li class="masthead__menu-item ">
+              <a href="/zh/year-archive/">研究动态</a>
+            </li>
+          
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <button type="button" aria-label="切换配色主题"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="切换主题"></i></button>
+          </li>
+          
+          <li class="masthead__menu-item persist site-language-control" translate="no">
+            
+            
+            <a id="site-language-toggle" href="/portfolio/entry-a7792531/" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+          </li>
+          
+        </ul>
+        <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+
+  <div class="sidebar sticky">
+  
+
+
+
+
+<div itemscope itemtype="http://schema.org/Person">
+
+  <div class="author__avatar">
+    
+    
+    	<img src="/media/1833b4c7-2106-486d-a47f-21485672a46b.jpg" alt="汪泽田" translate="no" data-site-owner-name-alt data-name-zh="汪泽田" fetchpriority="high">
+    
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name" translate="no" data-site-owner-name data-name-zh="汪泽田">汪泽田</h3>
+    
+    <p class="author__bio">教育人工智能工程、检索增强生成（RAG）、学习分析、多模态大语言模型</p>
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse" data-i18n="profile.details">个人资料</button>
+    <ul class="author__urls social-icons">
+      <!-- Font Awesome icons / Biographic information  -->
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>ZheJiang JiaXin</li>
+      
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>香港理工大学</li>
+      
+      
+      
+        <li><a href="mailto:26139861r@connect.polyu.h"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>电子邮件</a></li>
+      
+
+      <!-- Font Awesome and Academicons icons / Academic websites -->
+      
+            
+      
+            
+      
+      
+        <li><a href="https://orcid.org/0009-0002-3250-3609"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+      
+                              
+      
+      
+      
+      
+      
+
+      <!-- Font Awesome icons / Repositories and software development -->
+      
+            
+            
+      
+            
+            
+
+      <!-- Font Awesome icons / Social media -->
+              
+      
+      
+            
+      
+                  
+                  
+      
+            
+            
+            
+      
+            
+                  
+            
+      
+            
+            
+      
+              
+      
+                      
+      
+      
+            
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <meta itemprop="headline" content="自闭症早期筛查模型架构（研究中）">
+    <meta itemprop="description" content="TRACE 是一个保护隐私、采用开放权重模型的视频评估辅助系统，帮助家庭与临床医生判断 0 至 6 岁儿童是否需要接受发育评估。系统完全基于典型发育儿童的数据及公开发育量表构建，不使用患者视频或诊断标签。TRACE 分析一至三个日常家庭视频片段，以及最多三个、每个 20 秒的引导式游戏互动片段。系统通过带有机会锁定机制、不读取年龄信息的测量链，区分真正的未反应与未被观察到的行为，输出连续 D-score 量尺上的不确定性范围，并为临床医生提供带时间戳、可回放的证据记录。所有视频均严格保留在项目本地服务器上。">
+    <meta itemprop="datePublished" content="2026-11-11T00:00:00+08:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 class="page__title" itemprop="headline">自闭症早期筛查模型架构（研究中）
+</h1>
+          
+        
+        
+        
+          <p><i></i> · 2026</p>
+            
+        </header>
+      
+
+      <section class="page__content" itemprop="text">
+        
+        <p>使用视觉语言模型（VLM）分析家庭视频、辅助早期发育评估时，存在三个根本挑战：模型经常编造视频中未出现的行为；依据视觉年龄线索而非实际表现推断分数；以及通过略过未反应，或将缺少表现机会与未能完成任务混淆，掩盖负面证据。</p>
+<p>TRACE 通过一套心理测量与审计架构应对这些挑战。该架构完全基于典型发育儿童及公开条目库构建，条目库涵盖 21 个发育量表、共 818 个条目，不需要任何患者诊断标签。其三阶段测量链将双遍行为描述器、量表读取器，以及不读取年龄信息的连续 D-score 评分环节彼此解耦。通过机会锁定机制，每条记录被归类为“已完成”“存在有效机会”“未完成”或“未观察到”，确保缺失或无法判读的观察窗口不会被误计为发育表现不佳。TRACE 在典型发育儿童上系统审计并修正 VLM 的三类捷径偏差——行为编造、依据年龄线索评分，以及掩盖未完成证据——并在任何临床队列测试前，以密码学方式冻结系统。</p>
+<p>在部署使用时，家庭提交一至三个日常游戏视频片段；仅当额外视频可能改变建议时，才需要录制最多三个、每个 20 秒的引导任务。TRACE 在本地运行开放权重模型，确保视频不离开项目服务器。系统将儿童的 D-score 范围与临床界值比较，就是否寻求评估提供三级建议，而不作出诊断。临床医生可以直接查看带时间戳、可回放的证据片段；新加入的医院仅需使用本地典型发育儿童的数据，即可进行校准和性能审计，无需患者标签。
+<img src="/media/9048f4cb-4ef8-452d-86c7-314df6d1e3c6.png" alt="TRACE 系统测量与审计架构"></p>
+
+
+
+        <!-- Render the citation if supplied -->
+
+<!-- Create the variable so it exists in the event there is no citation -->
+
+
+
+
+<!-- If we have a block, display it after removing the pipe -->
+
+         
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+
+
+
+      </footer>
+
+      
+
+      
+
+
+
+  <nav class="pagination">
+    
+      <a href="/zh/portfolio/entry-64756022/" class="pagination--pager" title="国家自然科学基金青年科学基金项目（研究中）
+">上一页</a>
+    
+    
+      <a href="#" class="pagination--pager disabled">下一页</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+
+    <div class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- Support for MathJax -->
+
+
+<!-- end custom footer snippets -->
+
+        
+
+
+
+<div class="page__footer-copyright">
+  © 2026 <span translate="no">汪泽田</span>, 技术支持： <a href="https://jekyllrb.com" rel="nofollow" translate="no">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io" translate="no">AcademicPages</a>, 源自 <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow" translate="no">Minimal Mistakes</a>.<br>
+  <span data-i18n="footer.updated">更新于</span> 2026-12-12 · <a href="/zh/sitemap/">网站地图</a>
+</div>
+
+      </footer>
+    </div>
+
+    <script type="module" src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+  </body>
+</html>
+
